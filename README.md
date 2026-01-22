@@ -9,7 +9,7 @@ Una aplicación web interactiva diseñada para proporcionar información clara y
 ### Versión Actual
 - **MVP v1.0** - Versión inicial del producto mínimo viable
 
-## ✨ Características Principales
+## ✨ Características Principales 
 
 - 🐾 **Mascotas** - Normas y regulaciones sobre mascotas en el condominio
 - 🔊 **Ruidos** - Información sobre horarios y límites de ruido
