@@ -49,9 +49,9 @@ const topics = {
             <p><strong>Uso y reserva de espacios comunes:</strong></p>
             <ul class="list-disc pl-5 space-y-2">
                 <li>Salón social: se reserva con 15 días de anticipación en administración</li>
-                <li>BBQ y zonas verdes: disponibles por orden de llegada</li>
                 <li>Parque infantil: horario de 7:00 AM - 8:00 PM</li>
-                <li>Gimnasio: solo para residentes al día con administración</li>
+                <li>Piscina: horario de 8:00 a. m. a 8:00 p. m. con aforo controlado. El acceso es exclusivo para residentes que no se encuentren en mora, dado que se clasifica como una zona común no esencial. Se requiere reserva previa en app PROPERIX.</li>
+                <li>Gimnasio: Actualmente este espacio se encuentra fuera de servicio por falta de dotación técnica y seguridad. El ingreso no está permitido hasta que la Asamblea General apruebe su adecuación y puesta en marcha</li>
                 <li>Todos deben dejar los espacios limpios y ordenados</li>
             </ul>
             <p class="mt-4 text-sm bg-blue-50 p-3 rounded"><strong>Tip:</strong> Respeta los turnos y cuida las instalaciones como si fueran tuyas.</p>
