@@ -1,0 +1,49 @@
+/* Estilos personalizados adicionales para Parques de Castilla */
+
+/* Si necesitas agregar estilos CSS personalizados además de Tailwind, puedes hacerlo aquí */
+
+/* Footer estilos */
+footer {
+    margin-top: auto;
+}
+
+footer a {
+    color: #d1d5db;
+    text-decoration: none;
+    transition: color 0.3s ease;
+}
+
+footer a:hover {
+    color: #ffffff;
+}
+
+footer h4 {
+    color: #ffffff;
+    font-weight: 600;
+}
+
+/* Responsive footer adjustments */
+@media (max-width: 768px) {
+    footer {
+        padding-bottom: 4rem;
+    }
+}
+
+/* Estilos personalizados que podrías agregar: */
+
+/*
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.custom-shadow {
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+.custom-button:hover {
+    transform: scale(1.05);
+    transition: transform 0.2s ease;
+}
+*/
+
+/* Por ahora, todos los estilos están usando las clases de Tailwind CSS directamente en el HTML */
