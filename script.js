@@ -11,7 +11,7 @@ const topics = {
                 <li>Los ruidos excesivos de mascotas pueden generar llamados de atención</li>
                 <li>Se debe respetar el descanso de los demás residentes</li>
             </ul>
-            <p class="mt-4 text-sm bg-blue-50 p-3 rounded"><strong>Tip:</strong> Si tienes problemas con mascotas de vecinos, comunícate primero con el propietario o reporta a la administración.</p>
+            <p class="mt-4 text-sm bg-blue-50 p-3 rounded"><strong>Tip:</strong> Si tienes problemas con mascotas de vecinos, comunícate primero con el propietario o reporta a la administración mediante la APP PROPERIX.</p>
         `,
         video: "/assets/mascotas.mp4"
     },
@@ -36,7 +36,7 @@ const topics = {
             <ul class="list-disc pl-5 space-y-2">
                 <li>La cuota de administración vence el día 10 de cada mes</li>
                 <li>Los pagos en mora generan intereses de acuerdo a la ley</li>
-                <li>Métodos de pago: transferencia bancaria, efectivo en administración</li>
+                <li>Métodos de pago: transferencia bancaria, efectivo en apto 304 Torre 1</li>
                 <li>Se puede solicitar certificado de paz y salvo en administración</li>
                 <li>Las cuotas extraordinarias requieren aprobación en asamblea</li>
             </ul>
