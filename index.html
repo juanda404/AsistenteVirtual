@@ -1,158 +1,234 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="es">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Asistente Parques de Castilla 2</title>
     <script src="https://cdn.tailwindcss.com"></script>
-    <link rel="stylesheet" href="styles.css">
-</head>
-<body class="bg-gray-50 text-gray-800 font-sans">
+    <link rel="stylesheet" href="styles.css" />
+    <link rel="apple-touch-icon" sizes="180x180" href="/assets/favicon_io/apple-touch-icon.png" />
+    <link rel="icon" type="image/png" sizes="32x32" href="/assets/favicon_io/favicon-32x32.png" />
+    <link rel="icon" type="image/png" sizes="16x16" href="/assets/favicon_io/favicon-16x16.png" />
+    <link rel="manifest" href="/assets/favicon_io/site.webmanifest" />
+  </head>
+  <body class="bg-gray-50 text-gray-800 font-sans">
     <header class="bg-[#1B4F72] text-white p-4 shadow-lg sticky top-0 z-50">
-        <div class="container mx-auto flex justify-between items-center">
-            <div class="flex items-center gap-3">
-                <img src="./assets/logo_parques_castilla_apartamentos_.png" alt="Logo Parques de Castilla" class="h-12 w-auto">
-                <h1 class="text-lg font-bold">Guía Digital</h1>
-            </div>
-            <span class="text-xs bg-blue-500 px-2 py-1 rounded">MVP v1.0</span>
+      <div class="container mx-auto flex justify-between items-center">
+        <div class="flex items-center gap-3">
+          <img
+            src="./assets/logo_parques_castilla_apartamentos_.png"
+            alt="Logo Parques de Castilla"
+            class="h-12 w-auto"
+          />
+          <h1 class="text-lg font-bold">Guía Digital</h1>
         </div>
+        <span class="text-xs bg-blue-500 px-2 py-1 rounded">MVP v1.0</span>
+      </div>
     </header>
 
     <div class="container mx-auto p-4 md:max-w-4xl">
-    <div class="overflow-hidden rounded-2xl shadow-lg">
-        <img src="/assets/familic.png" alt="Portería Parques de Castilla" 
-             class="w-full h-48 md:h-64 object-cover">
+      <div class="overflow-hidden rounded-2xl shadow-lg">
+        <img
+          src="/assets/familic.png"
+          alt="Portería Parques de Castilla"
+          class="w-full h-48 md:h-64 object-cover"
+        />
+      </div>
     </div>
-</div>
-    
+
     <main class="container mx-auto p-4 md:max-w-4xl pb-24 md:pb-4">
-        <section class="mb-8">
-            <div class="bg-white p-6 rounded-xl shadow-sm border-l-4 border-blue-600">
-                <h2 class="text-xl font-semibold mb-2 text-blue-900">¿Qué necesitas saber hoy?</h2>
-                <p class="text-sm text-gray-600 italic">Explica los reglamentos de forma sencilla, basada en la Ley 675.</p>
-            </div>
-        </section>
-
-        <div class="grid grid-cols-2 md:grid-cols-3 gap-4 mb-8">
-            <button onclick="selectTopic('mascotas')" class="flex flex-col items-center p-4 bg-white rounded-lg shadow hover:bg-blue-50 transition transform hover:scale-105">
-                <span class="text-2xl mb-2">🐾</span>
-                <span class="text-sm font-medium">Mascotas</span>
-            </button>
-            <button onclick="selectTopic('ruidos')" class="flex flex-col items-center p-4 bg-white rounded-lg shadow hover:bg-blue-50 transition transform hover:scale-105">
-                <span class="text-2xl mb-2">🔊</span>
-                <span class="text-sm font-medium">Ruidos</span>
-            </button>
-            <button onclick="selectTopic('pagos')" class="flex flex-col items-center p-4 bg-white rounded-lg shadow hover:bg-blue-50 transition transform hover:scale-105">
-                <span class="text-2xl mb-2">💰</span>
-                <span class="text-sm font-medium">Pagos/Cartera</span>
-            </button>
-            <button onclick="selectTopic('zonas')" class="flex flex-col items-center p-4 bg-white rounded-lg shadow hover:bg-blue-50 transition transform hover:scale-105">
-                <span class="text-2xl mb-2">🧹</span>
-                <span class="text-sm font-medium">Zonas Comunes</span>
-            </button>
-            <button onclick="selectTopic('ley675')" class="flex flex-col items-center p-4 bg-white rounded-lg shadow hover:bg-blue-50 transition transform hover:scale-105">
-                <span class="text-2xl mb-2">⚖️</span>
-                <span class="text-sm font-medium">Ley 675</span>
-            </button>
-            <button onclick="selectTopic('convivencia')" class="flex flex-col items-center p-4 bg-white rounded-lg shadow hover:bg-blue-50 transition transform hover:scale-105">
-                <span class="text-2xl mb-2">💬</span>
-                <span class="text-sm font-medium">Convivencia</span>
-            </button>
+      <section class="mb-8">
+        <div
+          class="bg-white p-6 rounded-xl shadow-sm border-l-4 border-blue-600"
+        >
+          <h2 class="text-xl font-semibold mb-2 text-blue-900">
+            ¿Qué necesitas saber hoy?
+          </h2>
+          <p class="text-sm text-gray-600 italic">
+            Explica los reglamentos de forma sencilla, basada en la Ley 675.
+          </p>
         </div>
+      </section>
 
-        <div class="mb-8">
-            <div class="relative">
-                <input 
-                    type="text" 
-                    id="searchInput"
-                    placeholder="Pregunta algo (ej: ¿Cómo alquilar el salón?)" 
-                    class="w-full p-4 pl-12 rounded-full border border-gray-300 shadow-inner focus:outline-none focus:ring-2 focus:ring-blue-500"
-                    onkeypress="handleSearch(event)">
-                <span class="absolute left-4 top-4 text-gray-400">🔍</span>
-            </div>
-        </div>
+      <div class="grid grid-cols-2 md:grid-cols-3 gap-4 mb-8">
+        <button
+          onclick="selectTopic('mascotas')"
+          class="flex flex-col items-center p-4 bg-white rounded-lg shadow hover:bg-blue-50 transition transform hover:scale-105"
+        >
+          <span class="text-2xl mb-2">🐾</span>
+          <span class="text-sm font-medium">Mascotas</span>
+        </button>
+        <button
+          onclick="selectTopic('ruidos')"
+          class="flex flex-col items-center p-4 bg-white rounded-lg shadow hover:bg-blue-50 transition transform hover:scale-105"
+        >
+          <span class="text-2xl mb-2">🔊</span>
+          <span class="text-sm font-medium">Ruidos</span>
+        </button>
+        <button
+          onclick="selectTopic('pagos')"
+          class="flex flex-col items-center p-4 bg-white rounded-lg shadow hover:bg-blue-50 transition transform hover:scale-105"
+        >
+          <span class="text-2xl mb-2">💰</span>
+          <span class="text-sm font-medium">Pagos/Cartera</span>
+        </button>
+        <button
+          onclick="selectTopic('zonas')"
+          class="flex flex-col items-center p-4 bg-white rounded-lg shadow hover:bg-blue-50 transition transform hover:scale-105"
+        >
+          <span class="text-2xl mb-2">🧹</span>
+          <span class="text-sm font-medium">Zonas Comunes</span>
+        </button>
+        <button
+          onclick="selectTopic('ley675')"
+          class="flex flex-col items-center p-4 bg-white rounded-lg shadow hover:bg-blue-50 transition transform hover:scale-105"
+        >
+          <span class="text-2xl mb-2">⚖️</span>
+          <span class="text-sm font-medium">Ley 675</span>
+        </button>
+        <button
+          onclick="selectTopic('convivencia')"
+          class="flex flex-col items-center p-4 bg-white rounded-lg shadow hover:bg-blue-50 transition transform hover:scale-105"
+        >
+          <span class="text-2xl mb-2">💬</span>
+          <span class="text-sm font-medium">Convivencia</span>
+        </button>
+      </div>
 
-        <div id="results" class="hidden">
-            <div class="bg-white p-6 rounded-xl shadow-sm mb-4">
-                <h3 class="text-lg font-semibold mb-3 text-blue-900" id="resultTitle"></h3>
-                <div id="resultContent" class="text-gray-700 space-y-3"></div>
-            </div>
+      <div class="mb-8">
+        <div class="relative">
+          <input
+            type="text"
+            id="searchInput"
+            placeholder="Pregunta algo (ej: ¿Cómo alquilar el salón?)"
+            class="w-full p-4 pl-12 rounded-full border border-gray-300 shadow-inner focus:outline-none focus:ring-2 focus:ring-blue-500"
+            onkeypress="handleSearch(event)"
+          />
+          <span class="absolute left-4 top-4 text-gray-400">🔍</span>
         </div>
-        <section class="mt-8 mb-4">
-    <div class="overflow-hidden rounded-2xl shadow-lg">
-        <img src="/assets/zc1.png" alt="Piscina del Conjunto" 
-             class="w-full h-48 md:h-64 object-cover">
-    </div>
-    <p class="text-center text-xs text-gray-400 mt-2">Disfruta de nuestras zonas comunes con responsabilidad</p>
-</section>
+      </div>
+
+      <div id="results" class="hidden">
+        <div class="bg-white p-6 rounded-xl shadow-sm mb-4">
+          <h3
+            class="text-lg font-semibold mb-3 text-blue-900"
+            id="resultTitle"
+          ></h3>
+          <div id="resultContent" class="text-gray-700 space-y-3"></div>
+        </div>
+      </div>
+      <section class="mt-8 mb-4">
+        <div class="overflow-hidden rounded-2xl shadow-lg">
+          <img
+            src="/assets/zc1.png"
+            alt="Piscina del Conjunto"
+            class="w-full h-48 md:h-64 object-cover"
+          />
+        </div>
+        <p class="text-center text-xs text-gray-400 mt-2">
+          Disfruta de nuestras zonas comunes con responsabilidad
+        </p>
+      </section>
     </main>
 
-    <nav class="fixed bottom-0 w-full bg-white border-t flex justify-around p-3 md:hidden shadow-lg">
-        <a href="#" onclick="showSection('inicio')" class="text-blue-900 font-bold text-xs uppercase text-center flex flex-col items-center">
-            <span class="text-lg mb-1">🏠</span>
-            Inicio
-        </a>
-        <a href="#" onclick="showSection('reglas')" class="text-gray-400 text-xs uppercase text-center flex flex-col items-center">
-            <span class="text-lg mb-1">📋</span>
-            Reglas
-        </a>
-        <a href="#" onclick="showSection('ayuda')" class="text-gray-400 text-xs uppercase text-center flex flex-col items-center">
-            <span class="text-lg mb-1">❓</span>
-            Ayuda
-        </a>
+    <nav
+      class="fixed bottom-0 w-full bg-white border-t flex justify-around p-3 md:hidden shadow-lg"
+    >
+      <a
+        href="#"
+        onclick="showSection('inicio')"
+        class="text-blue-900 font-bold text-xs uppercase text-center flex flex-col items-center"
+      >
+        <span class="text-lg mb-1">🏠</span>
+        Inicio
+      </a>
+      <a
+        href="#"
+        onclick="showSection('reglas')"
+        class="text-gray-400 text-xs uppercase text-center flex flex-col items-center"
+      >
+        <span class="text-lg mb-1">📋</span>
+        Reglas
+      </a>
+      <a
+        href="#"
+        onclick="showSection('ayuda')"
+        class="text-gray-400 text-xs uppercase text-center flex flex-col items-center"
+      >
+        <span class="text-lg mb-1">❓</span>
+        Ayuda
+      </a>
     </nav>
 
     <!-- Footer -->
     <footer class="bg-[#1B4F72] text-white mt-16 md:mt-12">
-        <div class="container mx-auto px-4 py-10 md:max-w-4xl">
-            <!-- Footer Content -->
-            <div class="grid grid-cols-1 md:grid-cols-3 gap-8 mb-8">
-                <!-- Logo y descripción -->
-                <div class="flex flex-col items-start">
-                    <div class="flex items-center gap-2 mb-3">
-                        <img src="./assets/logo_parques_castilla_apartamentos_.png" alt="Logo Parques de Castilla" class="h-10 w-auto">
-                        <span class="font-bold text-lg">Parques de Castilla 2</span>
-                    </div>
-                    <p class="text-gray-300 text-sm">Guía digital para residentes</p>
-                </div>
-
-                <!-- Enlaces útiles -->
-                <div>
-                    <h4 class="font-semibold mb-3 text-white">Enlaces</h4>
-                    <ul class="space-y-2 text-sm text-gray-300">
-                        <li><a href="#" class="hover:text-white transition">Inicio</a></li>
-                        <li><a href="#" class="hover:text-white transition">Reglamentos</a></li>
-                        <li><a href="#" class="hover:text-white transition">Contacto</a></li>
-                        <li><a href="#" class="hover:text-white transition">Preguntas frecuentes</a></li>
-                    </ul>
-                </div>
-
-                <!-- Contacto -->
-                <div>
-                    <h4 class="font-semibold mb-3 text-white">Contacto</h4>
-                    <ul class="space-y-2 text-sm text-gray-300">
-                        <li>📧 juandavidsantamariag@gmail.com</li>
-                        <li>📱 +57 (123) 456-7890</li>
-                        <li>🏢 Calle  6 #1csur-49,xxx Colombia</li>
-                    </ul>
-                </div>
+      <div class="container mx-auto px-4 py-10 md:max-w-4xl">
+        <!-- Footer Content -->
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-8 mb-8">
+          <!-- Logo y descripción -->
+          <div class="flex flex-col items-start">
+            <div class="flex items-center gap-2 mb-3">
+              <img
+                src="./assets/logo_parques_castilla_apartamentos_.png"
+                alt="Logo Parques de Castilla"
+                class="h-10 w-auto"
+              />
+              <span class="font-bold text-lg">Parques de Castilla 2</span>
             </div>
+            <p class="text-gray-300 text-sm">Guía digital para residentes</p>
+          </div>
 
-            <!-- Divider -->
-            <div class="border-t border-gray-500 my-6"></div>
+          <!-- Enlaces útiles -->
+          <div>
+            <h4 class="font-semibold mb-3 text-white">Enlaces</h4>
+            <ul class="space-y-2 text-sm text-gray-300">
+              <li>
+                <a href="#" class="hover:text-white transition">Inicio</a>
+              </li>
+              <li>
+                <a href="#" class="hover:text-white transition">Reglamentos</a>
+              </li>
+              <li>
+                <a href="#" class="hover:text-white transition">Contacto</a>
+              </li>
+              <li>
+                <a href="#" class="hover:text-white transition"
+                  >Preguntas frecuentes</a
+                >
+              </li>
+            </ul>
+          </div>
 
-            <!-- Footer Bottom -->
-            <div class="flex flex-col md:flex-row justify-between items-center text-sm text-gray-400">
-                <p>&copy; 2026 Juan David Santamaria. Todos los derechos reservados.</p>
-                <div class="flex gap-6 mt-4 md:mt-0">
-                    <a href="#" class="hover:text-white transition">Privacidad</a>
-                    <a href="#" class="hover:text-white transition">Términos</a>
-                    <a href="#" class="hover:text-white transition">Política</a>
-                </div>
-            </div>
+          <!-- Contacto -->
+          <div>
+            <h4 class="font-semibold mb-3 text-white">Contacto</h4>
+            <ul class="space-y-2 text-sm text-gray-300">
+              <li>📧 juandavidsantamariag@gmail.com</li>
+              <li>📱 +57 (123) 456-7890</li>
+              <li>🏢 Calle 6 #1csur-49,xxx Colombia</li>
+            </ul>
+          </div>
         </div>
+
+        <!-- Divider -->
+        <div class="border-t border-gray-500 my-6"></div>
+
+        <!-- Footer Bottom -->
+        <div
+          class="flex flex-col md:flex-row justify-between items-center text-sm text-gray-400"
+        >
+          <p>
+            &copy; 2026 Juan David Santamaria. Todos los derechos reservados.
+          </p>
+          <div class="flex gap-6 mt-4 md:mt-0">
+            <a href="#" class="hover:text-white transition">Privacidad</a>
+            <a href="#" class="hover:text-white transition">Términos</a>
+            <a href="#" class="hover:text-white transition">Política</a>
+          </div>
+        </div>
+      </div>
     </footer>
 
     <script src="script.js"></script>
-</body>
+  </body>
 </html>
